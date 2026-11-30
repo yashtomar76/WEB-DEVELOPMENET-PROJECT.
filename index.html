@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrightPath Academy - Student Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="logo" href="#top">BrightPath</a>
+    <nav>
+      <a href="#courses">Courses</a>
+      <a href="#why">Why us</a>
+      <a class="nav-btn" href="#register">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <span class="shape s1" aria-hidden="true"></span>
+    <span class="shape s2" aria-hidden="true"></span>
+    <span class="shape s3" aria-hidden="true"></span>
+    <div class="hero-inner">
+      <p class="tag">Admissions are open</p>
+      <h1>Learn it. Build it. Own your future.</h1>
+      <p class="lead">Pick a course you love, join in two minutes, and start learning with people who love teaching.</p>
+      <div class="cta-row">
+        <a class="btn big" href="#register">Register now</a>
+        <a class="btn big light" href="#courses">See courses</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="courses">
+    <h2 class="title">Choose your course</h2>
+    <div class="grid courses">
+      <article class="course c1"><div class="emoji">💻</div><h3>Computer Science</h3><p>Code, algorithms and real projects.</p><button class="pick" data-course="Computer Science">Choose</button></article>
+      <article class="course c2"><div class="emoji">🌐</div><h3>Information Technology</h3><p>Networks, cloud and web systems.</p><button class="pick" data-course="Information Technology">Choose</button></article>
+      <article class="course c3"><div class="emoji">⚡</div><h3>Electronics</h3><p>Circuits, sensors and embedded devices.</p><button class="pick" data-course="Electronics">Choose</button></article>
+      <article class="course c4"><div class="emoji">⚙️</div><h3>Mechanical Engineering</h3><p>Design, build and test machines.</p><button class="pick" data-course="Mechanical Engineering">Choose</button></article>
+      <article class="course c5"><div class="emoji">📈</div><h3>Business Administration</h3><p>Management, marketing and startups.</p><button class="pick" data-course="Business Administration">Choose</button></article>
+    </div>
+  </section>
+
+  <section class="section why" id="why">
+    <h2 class="title">Why students love it</h2>
+    <div class="grid feats">
+      <div class="feat f1"><span>🎓</span><h3>Friendly teachers</h3><p>Small batches and doubt sessions that actually help.</p></div>
+      <div class="feat f2"><span>🧪</span><h3>Hands-on labs</h3><p>Build real things from the first month.</p></div>
+      <div class="feat f3"><span>🚀</span><h3>Career support</h3><p>Resume help, mock interviews and projects for your portfolio.</p></div>
+    </div>
+  </section>
+
+  <section class="register" id="register">
+    <div class="reg-intro">
+      <h2>Ready to join? Register here.</h2>
+      <p>Fill the form and we'll confirm your seat by email.</p>
+    </div>
+
+    <div class="card">
+      <form id="regForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Aarav Sharma" autocomplete="name">
+          <p class="error" id="nameError" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="aarav@example.com" autocomplete="email">
+          <p class="error" id="emailError" aria-live="polite"></p>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="mobile">Mobile number</label>
+            <input type="tel" id="mobile" name="mobile" placeholder="9876543210" inputmode="numeric" maxlength="10" autocomplete="tel-national">
+            <p class="error" id="mobileError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="course">Course</label>
+            <select id="course" name="course">
+              <option value="">Choose a course</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Information Technology">Information Technology</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Mechanical Engineering">Mechanical Engineering</option>
+              <option value="Business Administration">Business Administration</option>
+            </select>
+            <p class="error" id="courseError" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <fieldset class="field">
+          <legend>Gender</legend>
+          <div class="choices">
+            <label class="g1"><input type="radio" name="gender" value="Female"><span>Female</span></label>
+            <label class="g2"><input type="radio" name="gender" value="Male"><span>Male</span></label>
+            <label class="g3"><input type="radio" name="gender" value="Other"><span>Other</span></label>
+          </div>
+          <p class="error" id="genderError" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="row">
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="8+ characters" autocomplete="new-password">
+            <p class="error" id="passwordError" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="confirmPassword">Confirm password</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repeat password" autocomplete="new-password">
+            <p class="error" id="confirmPasswordError" aria-live="polite"></p>
+          </div>
+        </div>
+        <p class="hint">Use at least one letter and one number in your password.</p>
+
+        <button type="submit" class="btn full">Register now</button>
+      </form>
+
+      <div id="success" class="success" hidden tabindex="-1">
+        <svg class="tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"></circle><path d="M15 27l8 8 15-17"></path></svg>
+        <h2>You're registered! 🎉</h2>
+        <p id="successText"></p>
+        <button type="button" class="btn ghost" id="again">Register another student</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">BrightPath Academy · Student Registration Project</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
